@@ -1,18 +1,11 @@
 # 📋️ Job Posting Analyzer
-**Interview Practice App - AI Engineering Project**
+**Interview Practice App - Job Posting Analyzer & Interview Question Generator**
+
+**Tech Stack: Python | OpenAI + OpenRouter | LM Studio | Streamlit**
 
 This repo provides a tool to **analyze job descriptions and break down the key information** an applicant would need. Also serves as an **Interview Question Generator** based on the posting to help with interview practice. Powered by either an open-source or proprietary Large Language Model (LLM). 
 
-Project was built as an introduction to prompt engineering, calling LLM APIs and building local chatbots.
-
-Tech Stack: Python | OpenAI + OpenRouter | LM Studio | Streamlit
-
-## 🎯 Objectives:
-1. Build a LLM-powered tool that can help applicants prepare for interviews
-    * Job Posting Analyzer
-    * Interview Question Generator
-2. Add user-adjustable functionality: *choices of model, prompt techniques, change LLM's temperature*
-3. Implement as a single interactive webpage app
+Project was built as an introduction to prompt engineering, calling LLM APIs and building chatbots hosted locally.
 
 <div align="center">
   <img src="demo/demo.png" width="80%" alt="landing page image showcase of app" />
@@ -39,6 +32,13 @@ Tech Stack: Python | OpenAI + OpenRouter | LM Studio | Streamlit
     * Key files are in `src` folder and the app is in 3 splits: `app.py`, `prompts.py` and `ui.py`
 * A local open-source LLM (Gemma 4 on LM Studio) was used for most development. OpenRouter GPT 5 Nano was also used and available.
 * UI elements were built on Streamlit with some CSS custom styling.
+
+## 🎯 Objectives:
+1. Build a LLM-powered tool that can help applicants prepare for interviews
+    * Job Posting Analyzer
+    * Interview Question Generator
+2. Add user-adjustable functionality: *choices of model, prompt techniques, change LLM's temperature*
+3. Implement as a single interactive webpage app
 
 ## Key Findings & Demo Images
 <div align="center">
